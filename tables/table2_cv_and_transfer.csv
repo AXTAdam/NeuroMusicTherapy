@@ -1,0 +1,9 @@
+Stage,Target,Model,N,Pearson_r,p_value,Med_AUC,Q1vQ4_AUC
+PMEmo 5-Fold GroupKFold,Subjective Arousal(mean),RidgeCV_389,767,+0.836,3.30e-201,0.925,0.991
+PMEmo 5-Fold GroupKFold,Subjective Valence(mean),RidgeCV_389,767,+0.713,4.92e-120,0.852,0.962
+PMEmo 5-Fold GroupKFold,Objective EDA (z_fix17),PCA50+RidgeCV,761,+0.149,3.61e-05,0.559,0.608
+PMEmo Mediation Check,Actual EDA (z_fix17),OOF Pred Arousal,761,+0.170,2.33e-06,-,-
+Zero-Shot -> MCUD 1.0,MCUD Arousal,pred_arousal (RidgeCV),361,+0.805,2.09e-83,0.888,0.989
+Zero-Shot -> MCUD 1.0,MCUD Arousal,pred_eda_fix17 (PCA50+Ridge),361,+0.733,4.88e-62,0.846,0.977
+Zero-Shot -> MCUD 1.0,MCUD Valence,pred_valence (RidgeCV),361,+0.515,8.12e-26,0.749,0.851
+Zero-Shot -> MCUD 1.0,MCUD Arousal,pred_eda_slope (RF_389),361,+0.109,3.83e-02,0.498,0.549

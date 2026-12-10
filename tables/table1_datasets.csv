@@ -1,0 +1,3 @@
+Dataset,Role,Scale,QC_Alignment,Features
+PMEmo2019 (Source),Acoustic-to-Physiology Modeling,794 MP3 clips (36.2s med); 401 subjects,"7,530/7,960 clean 50Hz EDA traces (430 dropped: min<=0); 767 w/ VA; 761 >=17s",389 aligned Essentia v2.1_beta2
+MCUD 1.0 (Target),Zero-Shot Clinical Transfer & Eval,378 clinical songs; 42 RCT playlists,362 complete songs (16 missing Essentia excluded); 40 playlists >=4 tracks,389 aligned Essentia v2.1_beta2

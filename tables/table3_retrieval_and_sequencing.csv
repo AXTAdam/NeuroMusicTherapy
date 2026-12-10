@@ -1,0 +1,13 @@
+Benchmark,Method,Metric_1,Metric_2,Metric_3,Metric_4
+S1_General_Pool,Random,AUROC=0.492±0.105,R@20=0.036,NDCG@20=0.033,P@10=0.020
+S1_General_Pool,Acoustic_Centroid,AUROC=0.723±0.177,R@20=0.259,NDCG@20=0.248,P@10=0.200
+S1_General_Pool,Physio_3dim_Only,AUROC=0.788±0.135,R@20=0.212,NDCG@20=0.153,P@10=0.138
+S1_General_Pool,Physio_Acoustic_Hybrid,AUROC=0.982±0.047,R@20=0.871,NDCG@20=0.796,P@10=0.660
+S2_Hard_Clinical,Random,AUROC=0.518±0.081,R@20=0.163,NDCG@20=0.132,P@10=0.102
+S2_Hard_Clinical,Acoustic_Centroid,AUROC=0.536±0.111,R@20=0.183,NDCG@20=0.151,P@10=0.105
+S2_Hard_Clinical,Physio_3dim_Only,AUROC=0.566±0.136,R@20=0.205,NDCG@20=0.155,P@10=0.128
+S2_Hard_Clinical,Physio_Acoustic_Hybrid,AUROC=0.741±0.153,R@20=0.409,NDCG@20=0.317,P@10=0.250
+Iso_Sequencing (N=40),MCUD_Default,Step|dEDA|=0.0548,Tau=-0.131,TailRelax=0.563,Div=0.893
+Iso_Sequencing (N=40),Random_Order,Step|dEDA|=0.0565,Tau=-0.000,TailRelax=0.654,Div=0.928
+Iso_Sequencing (N=40),Iso_Physio_Order,Step|dEDA|=0.0190,Tau=+0.999,TailRelax=0.994,Div=0.782
+Iso_Sequencing (N=40),Iso_Diverse_Greedy,Step|dEDA|=0.0194,Tau=+0.973,TailRelax=0.985,Div=0.795
