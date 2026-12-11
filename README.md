@@ -107,7 +107,6 @@ Acoustic2EDA-MusicTherapy/
 │   ├── step3_train_dual_models.py                     # Artist-grouped 5-fold CV & zero-shot MCUD transfer
 │   ├── step4_mcud_clinical_analysis.py                # Clinical group stats, playlist audit & classification
 │   ├── step5_playlist_retrieval_and_iso_eval.py       # LOPO retrieval & iso-principle sequencing evaluation
-│   └── generate_paper_figures_and_tables.py           # Reproduces all manuscript figures and summary tables
 ├── tables/
 │   ├── paper_tables.md                                # Formatted summary of Tables 1-3
 │   ├── table1_datasets.csv                            # Cohort scale, QC & feature alignment
@@ -179,7 +178,6 @@ Run all commands from the repository root so relative `data/`, `figures/`, and `
 python scripts/step3_train_dual_models.py
 python scripts/step4_mcud_clinical_analysis.py
 python scripts/step5_playlist_retrieval_and_iso_eval.py
-python scripts/generate_paper_figures_and_tables.py
 ```
 
 **Option B — Full End-to-End Reproduction from Raw Audio & 50 Hz EDA (Steps 1–6):**
@@ -192,10 +190,7 @@ python scripts/step2_extract_pmemo_essentia.py
 python scripts/step3_train_dual_models.py
 python scripts/step4_mcud_clinical_analysis.py
 python scripts/step5_playlist_retrieval_and_iso_eval.py
-python scripts/generate_paper_figures_and_tables.py
 ```
-
-> **Note on `generate_paper_figures_and_tables.py`:** When raw `data/pmemo/PMEmo2019/EDA/1000_EDA.csv` is present, Figure 1 plots the exact recorded 50 Hz trace from Track #1000; if raw PMEmo EDA files are absent locally, the script automatically falls back to an illustrative 50 Hz signal curve for that inset while generating all remaining empirical panels and tables from `data/processed/` and `data/mcud/`.
 
 ---
 
